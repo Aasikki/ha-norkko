@@ -1,0 +1,19 @@
+{
+    "config": {
+        "step": {
+            "user": {
+                "description": "Hilfe zur Einrichtung findest du hier: {documentation_url}",
+                "data": {
+                    "location": "Standort"
+                }
+            }
+        },
+        "error": {
+            "connection": "Verbindung zum Server fehlgeschlagen.",
+            "unknown": "Ein unbekannter Fehler ist aufgetreten."
+        },
+        "abort": {
+            "already_configured": "Dieser Eintrag ist bereits eingerichtet."
+        }
+    }
+}
